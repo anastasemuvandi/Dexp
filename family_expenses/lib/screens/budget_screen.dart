@@ -70,8 +70,8 @@ class _BudgetScreenState extends State<BudgetScreen> {
           ],
           autofocus: true,
           decoration: const InputDecoration(
-            labelText: 'Monthly Budget (\$)',
-            prefixText: '\$ ',
+            labelText: 'Monthly Budget (RWF)',
+            prefixText: 'RWF ',
           ),
         ),
         actions: [

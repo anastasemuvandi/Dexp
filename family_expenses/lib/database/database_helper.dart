@@ -54,10 +54,9 @@ class DatabaseHelper {
     ''');
 
     for (final name in [
-      'Groceries',
+      'Home Feeding',
       'Utilities',
       'Transport',
-      'Dining',
       'Health',
       'Kids',
       'Other',

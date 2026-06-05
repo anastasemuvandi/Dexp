@@ -156,9 +156,9 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
-                      const Text('\$',
+                      const Text('RWF',
                           style: TextStyle(
-                              fontSize: 28,
+                              fontSize: 20,
                               fontWeight: FontWeight.w700,
                               color: kPrimary)),
                       const SizedBox(width: 6),

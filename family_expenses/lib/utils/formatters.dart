@@ -1,6 +1,6 @@
 import 'package:intl/intl.dart';
 
-final _currency = NumberFormat.currency(symbol: '\$', decimalDigits: 2);
+final _currency = NumberFormat.currency(symbol: 'RWF ', decimalDigits: 0);
 
 String formatCurrency(double v) => _currency.format(v);
 
